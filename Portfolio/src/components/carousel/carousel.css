@@ -12,7 +12,7 @@ body{
     width: 100%;
     height: auto; 
 }
-.about{
+/* .about{
     position: absolute;
     top: 400px;
     right: 60px;
@@ -64,7 +64,7 @@ body{
     background-size: cover;
     margin:5px;
     right:-100px;
-}
+} */
 .concept{
     position: absolute;
     transform: translate(0px, -400px);

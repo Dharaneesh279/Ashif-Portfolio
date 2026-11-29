@@ -25,9 +25,39 @@
 }
 
 .wedding{
+    --wv-r: 2.1333;
+    --wv-gutter: 30px;
+    --wv-top: 40px;
+    --wv-overhead: 200px;
+    --wv-h: min(
+        calc((100vw - 2 * var(--wv-gutter)) / var(--wv-r)),
+        calc(100vh - var(--wv-overhead)),
+        calc(1200px / var(--wv-r))
+    );
+    --wv-block: calc(var(--wv-h) + var(--wv-top));
     background-color: rgb(255, 255, 255);
-    height: 240vh;
-    margin-top: 50px;
+    height: calc(220vh + var(--wv-block));
+}
+
+.wedding-intro-video {
+    width: min(calc(100% - 2 * var(--wv-gutter)), calc((100vh - var(--wv-overhead)) * var(--wv-r)));
+    max-width: 1200px;
+    margin: var(--wv-top) auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+}
+.wedding-intro-video .lazy-video-wrapper {
+    aspect-ratio: var(--wv-r);
+    height: auto;
+}
+.wedding-intro-video .lazy-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
 }
 .wedding-image{
     position: relative;
@@ -90,7 +120,7 @@
 .wedding-video-track video {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 18px;
     display: block;
 }
@@ -154,12 +184,13 @@
 }
 @media(max-width:1024px){
     .wedding{
-        height: 110vh;
+        height: calc(110vh + var(--wv-block));
     }
 }
 @media (max-width: 900px) {
     .wedding{
-        height: 110vh;
+        --wv-gutter: 20px;
+        height: calc(110vh + var(--wv-block));
     }
     .wedding-carousel-wrapper {
         padding: 100px 20px 15px;
@@ -168,7 +199,8 @@
 }
 @media (max-width: 768px) {
     .wedding{
-        height: 120vh;
+        --wv-top: 30px;
+        height: calc(100vh + var(--wv-block));
     }
     .wedding-title {
         font-size: 2rem;
@@ -184,6 +216,11 @@
 }
 
 @media (max-width: 650px) {
+    .wedding{
+        --wv-gutter: 15px;
+        --wv-top: 24px;
+        height: calc(140vh + var(--wv-block));
+    }
     .wedding-title {
         font-size: 1.8rem;
         margin-bottom: 10px;
@@ -210,7 +247,10 @@
 
 @media (max-width: 550px) {
     .wedding{
-        height: 73vh;
+        --wv-gutter: 10px;
+        --wv-top: 18px;
+        --wv-overhead: 140px;
+        height: calc(120vh + var(--wv-block));
     }
     .wedding-title {
         font-size: 1.5rem;
@@ -237,7 +277,8 @@
 }
 @media (max-width: 450px){
     .wedding{
-        height: 85vh;
+        --wv-gutter: 8px;
+        height: calc(70vh + var(--wv-block));
     }
     .wedding-caption{
         padding-top: 30px;
@@ -249,7 +290,7 @@
 }
 @media (max-width: 400px) {
     .wedding{
-        height: 75vh;
+        height: calc(60vh + var(--wv-block));
     }
     .wedding-title {
         font-size: 1.2rem;

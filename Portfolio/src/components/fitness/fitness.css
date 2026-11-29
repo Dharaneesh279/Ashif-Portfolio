@@ -1,5 +1,5 @@
 .fitness-txt{
-    color:#fff;
+    color:#D9D9D9;
     font-family: 'Monument-Extended', sans-serif;
     font-size: 3rem;
     text-align: left;
@@ -7,7 +7,7 @@
     margin-left: 30px;
 }
 .fitnessDes{
-    color:#fff;
+    color:#D9D9D9;
     font-family: 'Monument-Extended', sans-serif;
     font-size: 0.7rem;
     text-align: left;
@@ -19,7 +19,49 @@
     justify-content: space-between; 
     gap: 10px;                   
     padding: 40px;
+    margin-bottom: 20px;
 }
+
+.fitness-intro-video {
+    position: relative;
+    width: min(calc(100% - 60px), 1200px);
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    margin: 30px auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+}
+.IronManvideo-logo {
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 180px;
+    aspect-ratio: 3 / 1;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    margin: 16px auto 0;
+}
+.fitness-intro-video .lazy-video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.fitness-intro-video .lazy-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+}
+
 .Fitnessvideo-card {
     display: flex;
     flex-direction: column;
@@ -108,7 +150,8 @@
         font-size: 0.35rem;
     }
     .creatorName {
-        font-size: 1rem;
+        margin-top: 10px;
+        font-size: 0.8rem;
     }
     .creatorDes{
         font-size: 0.4rem;
@@ -128,9 +171,36 @@
         margin-left: 10px;
     }
     .creatorName {
+        margin-top: 5px;
         font-size: 0.7rem;
     }
     .creatorDes{
         font-size: 0.5rem;
+    }
+}
+
+/*intro video*/
+@media (max-width: 768px) {
+    .fitness-intro-video {
+        width: calc(100% - 40px);
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 550px) {
+    .fitness-intro-video {
+        width: calc(100% - 24px);
+        margin-top: 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .fitness-intro-video {
+        width: calc(90% - 20px);
+        border-radius: 6px;
+        margin-bottom: 20px;
     }
 }

@@ -3,10 +3,11 @@ import './wedding.css';
 import LazyVideo from "../LazyVideo/LazyVideo";
 
 const videos = [
-  { src: "/video/Wedding1.mp4", poster: "/img/Wedding1-TN-New.jpeg" },
-  { src: "/video/Wedding2.mp4", poster: "/img/Wedding2-TN-New.jpeg" },
-  { src: "/video/Wedding3.mp4", poster: "/img/Wedding3-TN-New.jpeg" },
-  { src: "/video/Wedding4.mp4", poster: "/img/Wedding4-TN-New.jpeg" },
+  { src: "/video/Wedding1-New.mp4", poster: "/img/Wedding01-TN.jpg" },
+  { src: "/video/Wedding2-New.mp4", poster: "/img/Wedding02-TN.jpg" },
+  { src: "/video/Wedding3-New.mp4", poster: "/img/Wedding03-TN.jpg" },
+  { src: "/video/Wedding4-New.mp4", poster: "/img/Wedding04-TN.jpg" },
+  { src: "/video/Wedding5-New.mp4", poster: "/img/Wedding05-TN.jpg" },
 ];
 
 const Wedding = () => {
@@ -51,8 +52,12 @@ const Wedding = () => {
         <h1 className="wedding-title">“Where Love<br/>Becomes Cinema”</h1>
         <p className="wedding-des">Every wedding is a story of love, culture,<br/>and unforgettable momentscrafted into<br/> timeless cinematic memories.</p>
       </div>
-      <div className="wedding-carousel-wrapper">
+      {/* singleRawVideo */}
+      <div className="wedding-intro-video">
+        <LazyVideo src="/video/Reywed1.mp4" poster="/img/Wedding_Raw_1.jpg"/>
+      </div>
 
+      <div className="wedding-carousel-wrapper">
         <button
           className={`wedding-arrow wedding-arrow--left ${!canLeft ? 'wedding-arrow--disabled' : ''}`}
           onClick={() => slide('left')}

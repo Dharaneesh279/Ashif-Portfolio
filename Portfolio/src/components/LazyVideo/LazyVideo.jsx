@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import "./LazyVideo.css";
-import { getVideoUrl } from "../../utils/video";
 
 const LazyVideo = ({
   src,
@@ -32,7 +31,7 @@ const LazyVideo = ({
     <div ref={wrapperRef} className="lazy-video-wrapper">
       {isVisible && (
         <video
-          src={getVideoUrl(src)}
+          src={src}
           poster={poster}
           controls
           preload={preload}

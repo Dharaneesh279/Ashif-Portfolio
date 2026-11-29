@@ -6,6 +6,18 @@
     margin-top: 40px;
     margin-left: 50px;
 }
+
+.hero-video {
+    display: block;
+    width: 90%;
+    max-width: 1600px;
+    height: auto;
+    margin: 1px auto 0;
+    border-radius: 15px;
+    object-fit: contain;
+    background: #000;
+}
+
 .k25Des{
     color:#9A9898;
     font-family: 'Rimouski', sans-serif;
@@ -27,6 +39,7 @@
     justify-content: space-between; 
     gap: 10px;                   
     padding: 40px;
+    padding-top:0px;
     margin-top: 50px;
 }
 .Recentvideo-container2{
@@ -34,6 +47,7 @@
     justify-content: space-between; 
     gap: 10px;                   
     padding: 40px;
+    padding-top:0px;
 }
 .Recentvideo-card {
     display: flex;
@@ -68,6 +82,8 @@
         margin-left: 45px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        margin-top: 0px;
+        padding-top:0px;
         padding: 30px;
     }
     .videoName{
@@ -87,6 +103,8 @@
         margin-left: 40px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        margin-top: 0px;
+        padding-top:0px;
         padding: 20px;
     }
     .videoName{
@@ -106,6 +124,7 @@
         margin-left: 30px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        padding-top:0px;
         padding: 15px;
     }
     .videoName{
@@ -125,6 +144,8 @@
         margin-left: 30px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        margin-top: 0px;
+        padding-top:0px;
         padding: 10px;
         gap: 0px;
     }
@@ -149,6 +170,8 @@
         margin-left: 25px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        margin-top: 0px;
+        padding-top:0px;
         padding: 10px;
         gap: 5px;;
     }
@@ -160,7 +183,7 @@
         font-size: 0.6rem;
     }
     .videoDes{
-        font-size: 0.5rem;
+        font-size: 0.4rem;
         margin-top: 2px;
     }
 }
@@ -175,6 +198,8 @@
         margin-left: 25px;
     }
     .Recentvideo-container1, .Recentvideo-container2 {
+        margin-top: 0px;
+        padding-top:0px;
         padding: 5px;
         gap: 5px;
     }
@@ -185,7 +210,23 @@
         font-size: 0.5rem;
     }
     .videoDes{
-        font-size: 0.4rem;
+        font-size: 0.39rem;
         margin-top: 2px;
+    }
+}
+
+/* hero-video responsive */
+@media (max-width: 768px) {
+    .hero-video {
+        width: 92%;
+        margin: 10px auto 0;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero-video {
+        width: 95%;
+        margin: 2px auto 0;
+        border-radius: 6px;
     }
 }

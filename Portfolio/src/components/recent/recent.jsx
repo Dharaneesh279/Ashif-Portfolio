@@ -1,4 +1,3 @@
-import React from "react";
 import "./recent.css";
 import LazyVideo from "../LazyVideo/LazyVideo";
 import { getVideoUrl } from "../../utils/video";
@@ -6,26 +5,20 @@ import { getVideoUrl } from "../../utils/video";
 const RecentWorks = () => {
   return (
     <div className="recent-works">
-      <h2 className="k25Title">2025 — A Year in Frames</h2>
+      <h2 className="k25Title">2026 — A Year in Frames</h2>
       <p className="k25Des">Edited, framed, and visualized by Ashif.</p>
 
       {/* HERO VIDEO (normal video, not lazy) */}
-      <video className="hero-video"
-        src={getVideoUrl("/video/2025-Wrapped-Video.mp4")}
-        loop
-        autoPlay
-        muted
-        playsInline
-        style={{
-          width: "90%",
-          height: "auto",
-          display: "block",
-          borderRadius: "15px",
-          marginLeft: "auto",
-          marginRight: "auto",
-          marginTop: "30px",
-        }}
-      />
+      <video
+    className="hero-video"
+    src="/video/2026-Wrapped-Video.mp4"
+    poster="/img/2026-Wrapped-TN.png"
+    loop
+    autoPlay
+    muted
+    playsInline
+    preload="auto"
+/>
 
       {/* ROW 1 */}
       <div className="Recentvideo-container1">
@@ -33,7 +26,7 @@ const RecentWorks = () => {
           <LazyVideo src="/video/Main8.mp4"poster="/img/Main8-TN-New.jpeg"/>
           <h1 className="videoName">Monisha Blessy</h1>
           <p className="videoDes">
-            When visuals meet the interlude, magic happens.
+            Visuals meet the interlude
           </p>
         </div>
 
@@ -46,7 +39,7 @@ const RecentWorks = () => {
         <div className="Recentvideo-card">
           <LazyVideo src="/video/Main20.mp4" poster="/img/Main20-TN-New.jpeg"/>
           <h1 className="videoName">Swaminathan</h1>
-          <p className="videoDes">New York motion, premium visual grading.</p>
+          <p className="videoDes">New York, premium visual grading.</p>
         </div>
       </div>
 
@@ -66,7 +59,7 @@ const RecentWorks = () => {
 
         <div className="Recentvideo-card">
           <LazyVideo src="/video/Main27.mp4" poster="/img/Main27-TN-New.jpeg"/>
-          <h1 className="videoName">Dharani Hephzibah</h1>
+          <h1 className="videoName">Dharani</h1>
           <p className="videoDes">
             A saree tells the story the heart sings.
           </p>

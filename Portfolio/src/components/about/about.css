@@ -1,0 +1,229 @@
+.hero-stack {
+  position: relative;
+}
+
+.hero-stack__hero {
+  position: sticky;
+  top: var(--hero-pin, 0px);
+  z-index: 0;
+}
+
+.about-sec {
+  --gutter: clamp(20px, 2.4vw, 48px);
+  --title-size: clamp(2rem, 5vw, 6.2rem);
+  --about-radius: clamp(24px, 6.6vw, 110px);
+
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  min-height: 260vh;
+  padding: clamp(48px, 9vh, 120px) var(--gutter) clamp(48px, 10vh, 120px);
+  background: #ffffff;
+  color: #000000;
+  font-family: 'Inter Variable', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  border-radius: var(--about-radius) var(--about-radius) 0 0;
+}
+.about-sec,
+.about-sec * {
+  font-family: 'Inter Variable', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.about-sec__head {
+  position: sticky;
+  top: var(--about-pin, 0px);
+  z-index: 2;
+  background: #ffffff;
+}
+
+.about-sec__title {
+  margin: 0;
+  max-width: min(100%, 16em);
+  font-size: var(--title-size);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  font-family: 'Monument-Extended';
+}
+
+.about-sec__label {
+  position: absolute;
+  right: 0;
+  bottom: calc(var(--title-size) * 0.3);
+  color: #A2A2A2;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.about-sec__body {
+  --body-gap: clamp(20px, 4.5vh, 56px);
+  position: sticky;
+  top: calc(var(--title-size) + var(--body-gap));
+  z-index: 1;
+  margin-top: var(--body-gap);
+}
+
+.about-sec__bio {
+  margin: 0;
+  max-width: 100%;
+  font-size: clamp(1.5rem, min(4.2vw, 6.6vh), 5.6rem);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+}
+
+.about-word {
+  color: color-mix(in srgb, #B8A041 calc(var(--w, 0) * 100%), #000000);
+  font-family:'Rimouski';
+}
+
+.about-sec__link {
+  display: inline-block;
+  margin-top: clamp(28px, 5vh, 56px);
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.28em;
+  text-decoration-thickness: 1px;
+  font-family:'Rimouski';
+  color:#B8A041;
+}
+
+.about-sec__link:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 900px) {
+  .about-sec__title { max-width: 100%; }
+  .about-sec__label { display: none; }
+  .about-sec__bio { font-size: clamp(1.45rem, 7vw, 2.8rem); line-height: 1.18; }
+}
+
+@media (max-width: 768px) {
+  .about-sec {
+    --gutter: 30px;
+    --title-size: clamp(2.5rem, 7vw, 4rem);
+    --about-radius: 65px;
+
+    min-height: 240vh;
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .about-sec__title {
+    max-width: 100%;
+    line-height: 1.05;
+  }
+
+  .about-sec__label {
+    display: none;
+  }
+
+  .about-sec__body {
+    --body-gap: clamp(24px, 4vh, 40px);
+  }
+
+  .about-sec__bio {
+    font-size: clamp(1.5rem, 4.5vw, 2.8rem);
+    line-height: 1.2;
+  }
+
+  .about-sec__link {
+    margin-top: 35px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-sec {
+    --gutter: 25px;
+    --title-size: clamp(2.2rem, 7.5vw, 3.5rem);
+    --about-radius: 50px;
+    min-height: 220vh;
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .about-sec__head {
+    top: var(--about-pin, 0px);
+  }
+
+  .about-sec__title {
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+  }
+
+  .about-sec__body {
+    --body-gap: 28px;
+  }
+
+  .about-sec__bio {
+    font-size: clamp(1.4rem, 4.8vw, 2.2rem);
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+  }
+
+  .about-sec__link {
+    margin-top: 30px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 550px) {
+  .about-sec {
+    --gutter: 20px;
+    --title-size: clamp(2rem, 8vw, 3rem);
+    --about-radius: 40px;
+    min-height:180vh;
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .about-sec__title {
+    line-height: 1.1;
+  }
+
+  .about-sec__body {
+    --body-gap: 24px;
+  }
+
+  .about-sec__bio {
+    font-size: clamp(1.35rem, 5vw, 1.9rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+  }
+
+  .about-sec__link {
+    margin-top: 26px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .about-sec {
+    --gutter: 16px;
+    --title-size: clamp(1.8rem, 8.5vw, 2.4rem);
+    --about-radius: 32px;
+    min-height: 180vh;
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .about-sec__title {
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+  }
+
+  .about-sec__body {
+    --body-gap: 22px;
+  }
+
+  .about-sec__bio {
+    font-size: clamp(1.2rem, 5.2vw, 1.55rem);
+    line-height: 1.27;
+    letter-spacing: -0.025em;
+  }
+
+  .about-sec__link {
+    margin-top: 22px;
+    font-size: 0.8rem;
+  }
+}

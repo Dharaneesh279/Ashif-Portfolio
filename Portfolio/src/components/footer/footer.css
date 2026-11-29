@@ -1,86 +1,65 @@
-.footer{
-    position: absolute;
-    width: 100%;
-    height: 65vh;
-}
-.footerDes{
+.footer {
     position: relative;
-    top:-550px;
+    width: 100%;
+}
+
+.footer-cover {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    overflow: hidden;
+    background: #b9b9b9;
+    --footer-radius: clamp(24px, 6.6vw, 110px);
+    border-radius: 0 0 var(--footer-radius) var(--footer-radius);
+}
+
+.footer-cover__img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.footerDes,
+.footerContact{
+    position: absolute;
+    margin: 0;
     color: #2C2C2C;
     font-family: 'Monument-Extended', sans-serif;
-    font-size: 4rem;
-    text-align: left;
-    margin-left: 30px;
 }
 .footerContact{
-    position: relative;
-    top:-550px;
-    color: #2C2C2C;
-    font-family: 'Monument-Extended', sans-serif;
+    bottom: calc(var(--footer-radius) + 8px);
+    right: 30px;
     font-size: 2rem;
     text-align: right;
-    margin-right: 30px;
+}
+.footerDes{
+    top: calc(100% - (482px + var(--footer-radius) + 8px + 7px));
+    left: 30px;
+    font-size: 4rem;
+    text-align: left;
 }
 
 @media (max-width:1080px) {
-    .footerDes{
-        font-size: 3.2rem;
-        top:-480px;
-    }
-    .footerContact{
-        top:-430px;
-        font-size: 1.7rem;
-    }
+    .footerDes{ font-size: 3.2rem; top: calc(100% - (425px + var(--footer-radius) + 8px + 16px)); }
+    .footerContact{ font-size: 1.7rem; }
 }
 @media (max-width:768px) {
-    .footerDes{
-        font-size: 2.8rem;
-        top:-400px;
-    }
-    .footerContact{
-        top:-380px;
-        font-size: 1.4rem;
-    }
+    .footerDes{ font-size: 2.8rem; top: calc(100% - (351px + var(--footer-radius) + 8px + 7px)); }
+    .footerContact{ font-size: 1.4rem; }
 }
 @media (max-width:650px) {
-    .footerDes{
-        font-size: 2.5rem;
-        top:-350px;
-    }
-    .footerContact{
-        top:-320px;
-        font-size: 1.2rem;
-    }
+    .footerDes{ font-size: 2.5rem; top: calc(100% - (306px + var(--footer-radius) + 8px + 25px)); }
+    .footerContact{ font-size: 1.2rem; }
 }
 @media (max-width:550px) {
-    .footerDes{
-        font-size: 2.2rem;
-        top:-280px;
-        margin-left: 20px;
-    }
-    .footerContact{
-        top:-250px;
-        font-size: 1rem;
-        margin-right: 20px;
-    }
+    .footerDes{ font-size: 2.2rem; left: 20px; top: calc(100% - (241px + var(--footer-radius) + 8px + 53px)); }
+    .footerContact{ font-size: 1rem; right: 20px; }
 }
 @media (max-width:450px) {
-    .footerDes{
-        font-size: 1.8rem;
-        top:-230px;
-    }
-    .footerContact{
-        top:-210px;
-        font-size: 0.8rem;
-    }
+    .footerDes{ font-size: 1.8rem; top: calc(100% - (197px + var(--footer-radius) + 8px + 40px)); }
+    .footerContact{ font-size: 0.8rem; }
 }
 @media (max-width:350px) {
-    .footerDes{
-        font-size: 1.5rem;
-        top:-200px;
-    }
-    .footerContact{
-        top:-190px;
-        font-size: 0.7rem;
-    }
+    .footerDes{ font-size: 1.5rem; top: calc(100% - (172px + var(--footer-radius) + 8px + 17px)); }
+    .footerContact{ font-size: 0.7rem; }
 }

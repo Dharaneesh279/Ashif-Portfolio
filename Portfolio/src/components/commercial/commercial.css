@@ -1,8 +1,9 @@
-.commercial{
+.commercial {
     position: relative;
     background-color: rgb(255, 255, 255);
     margin-top: 100px;
 }
+
 .commercial-txt {
     position: relative;
     font-family: 'Monument-Extended', sans-serif;
@@ -10,193 +11,287 @@
     text-align: left;
     margin-left: 30px;
     margin-top: 50px;
-    padding-top: 80px;
+    padding-top: 30px;
 }
-.commercialDes {
-    position: relative;
+.commDes{
+    color:#000000;
     font-family: 'Monument-Extended', sans-serif;
-    font-size: 0.8rem;
+    font-size:0.9rem;
     text-align: left;
     margin-left: 30px;
-    margin-top: 10px;
+    margin-top: 5px;
 }
-.Commercialvideo-container{
+
+.Commercialvideo-container {
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;
     gap: 10px;
     padding: 40px;
 }
-.Ccommercialvideo-card {
+
+.Commercialvideo-card {
     display: flex;
     flex-direction: column;
     width: 30%;
 }
+
 .Commercialvideo-card video {
     width: 100%;
     border-radius: 15px;
 }
-.studio{
+
+.Commercialvideo-logo {
+    display: block;
+    flex: 0 0 auto;
+    align-self: center;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 180px;
+    aspect-ratio: 3 / 1;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+    margin: 16px auto 0;
+}
+
+.logoS {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    max-width: 700px;
+    margin: 10px auto 40px;
+    padding: 0 30px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.logoS-images {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.er1 {
+    width: clamp(35px, 5vw, 45px);
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.er {
+    width: clamp(100px, 15vw, 125px);
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.commercialDes {
+    margin: 0;
+    text-align: center;
+}
+
+.commercialDes {
+    font-family: 'OCR-A-Extended', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 800;
+    line-height: 1.5;
+    text-align: left;
+    margin: 0;
+}
+
+.studio {
     position: relative;
     font-family: 'Monument-Extended', sans-serif;
     font-size: 3rem;
     margin-top: 20px;
     margin-left: 30px;
 }
-.logoS{
-    position: relative;
-    display: flex;
-    justify-content: flex-end;
-    right:100px;
-}
-.dn{
-    position:relative;
-    width: 65px;
-    height: 65px;
-    background-size: cover;
-    margin-top:5px;
-}
-.er{
-    position:relative;
-    width: 55px;
-    height: 55px;
-    background-size: cover;
-    margin:5px;
-}
-.studioVideo{
+
+.studioVideo {
     position: relative;
     width: 85%;
     display: block;
     margin-left: auto;
     margin-right: auto;
-    padding-bottom: 100px;
+    padding-bottom: 80px;
 }
+
 @media (max-width: 1080px) {
-    .studio{
+    .studio {
         font-size: 2.7rem;
     }
-    .logoS{
-        right:70px;
-    }
-    .er{
-        margin-left:0px;
-    }
 }
+
 @media (max-width: 768px) {
+    .Commercialvideo-logo {
+        width: 60%;
+        margin-top: 12px;
+    }
+
+    .commDes{
+        font-size: 0.8rem;
+        margin-left: 20px;
+        margin-bottom: 1px;
+    }
+
     .Commercialvideo-container {
         padding: 30px;
         margin-top: 20px;
     }
-    .commercial-txt{
+
+    .commercial-txt {
         font-size: 2.2rem;
     }
+
     .commercialDes {
         font-size: 0.7rem;
     }
-    .studio{
+
+    .studio {
         font-size: 2.1rem;
     }
-    .logoS{
-        right:50px;
-    }
-    .er{
-        margin-left:0px;
+    .studioVideo {
+        padding-bottom: 60px;
     }
 }
-@media (max-width: 650px){
+
+@media (max-width: 650px) {
+    .Commercialvideo-logo {
+        width: 64%;
+        margin-top: 9px;
+    }
+
     .Commercialvideo-container {
         padding: 15px;
         margin-top: 15px;
     }
-    .commercial-txt{
+    .commDes{
+        font-size: 0.3rem;
+        margin-left: 10px;
+        margin-bottom: 1px;
+    }
+
+    .commercial-txt {
         font-size: 1.8rem;
         margin-top: 30px;
-        padding-top: 50px;
-        margin-left: 20px;
+        padding-top: 10px;
+        margin-left: 10px;
     }
+
+    .logoS {
+        padding: 0 20px;
+        gap: 6px;
+    }
+
     .commercialDes {
         font-size: 0.6rem;
-        margin-left: 20px;
     }
-    .studio{
+
+    .studio {
         font-size: 1.7rem;
         margin-left: 20px;
     }
-    .logoS{
-        right:40px;
-    }
-    .er{
-        margin-left:0px;
-        width: 45px;
-        height: 45px;
-    }
-    .dn{
-        width: 55px;
-        height: 55px;
+    .studioVideo {
+        padding-bottom: 45px;
     }
 }
-@media (max-width: 550px){
-    .commercial{
+
+@media (max-width: 550px) {
+    .Commercialvideo-logo {
+        width: 70%;
+        margin-top: 7px;
+    }
+
+    .commercial {
         margin-top: 75px;
     }
+    .commDes{
+        font-size: 0.45rem;
+    }
+
     .Commercialvideo-container {
         padding: 10px;
         margin-top: 10px;
     }
-    .Commercialvideo-card{
+
+    .Commercialvideo-card {
         border-radius: 5px;
     }
-    .commercial-txt{
+
+    .commercial-txt {
         font-size: 1.5rem;
     }
+
     .commercialDes {
-        font-size: 0.5rem;
+        font-size: 0.4rem;
     }
-    .studio{
+
+    .studio {
         font-size: 1.4rem;
     }
-    .logoS{
-        right:35px;
+    .studioVideo {
+        padding-bottom: 30px;
     }
-    .er{
-        margin-left:0px;
+    
+    .logoS {
+        gap: 10px;
+        padding: 0 15px;
+    }
+
+    .logoS-images {
+        gap: 6px;
+    }
+
+    .er1 {
+        width: 32px;
+    }
+
+    .er {
+        width: 100px;
     }
 }
-@media (max-width: 400px){
-    .commercial{
+
+@media (max-width: 400px) {
+    .Commercialvideo-logo {
+        width: 76%;
+        margin-top: 5px;
+    }
+
+    .commercial {
         margin-top: 50px;
     }
+
     .Commercialvideo-container {
         padding: 5px;
         margin-top: 10px;
     }
-    .Commercialvideo-card{
-        border-radius: 5px;
-    }
-    .commercial-txt{
+
+    .commercial-txt {
         font-size: 1rem;
         margin-top: 20px;
         padding-top: 20px;
         margin-left: 10px;
     }
-    .commercialDes {
+
+    .logoS {
+        padding: 0 10px;
+        gap: 4px;
+        margin-bottom: 24px;
+    }
+    .commDes{
         font-size: 0.3rem;
         margin-left: 10px;
     }
-    .studio{
+
+    .commercialDes {
+        font-size: 0.4rem;
+    }
+
+    .studio {
         font-size: 1rem;
         margin-left: 10px;
-    }
-    .logoS{
-        right:30px;
-    }
-    .er{
-        margin-bottom: 0px;
-        margin-left:0px;
-        width: 35px;
-        height: 35px;
-    }
-    .dn{
-        width: 45px;
-        height: 45px;
     }
 }

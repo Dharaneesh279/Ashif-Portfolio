@@ -1,4 +1,3 @@
-import React from "react";
 import "./onam.css";
 import { getVideoUrl } from "../../utils/video";
 
@@ -12,7 +11,6 @@ const videos = [
 
 const DUPLICATED = [...videos, ...videos];
 const REVERSED = [...videos].reverse();
-const DUPLICATED_REVERSE = [...REVERSED, ...REVERSED];
 
 const Onam = () => {
   return (
@@ -32,24 +30,6 @@ const Onam = () => {
         <div className="onam-track forward">
           {DUPLICATED.map((v, i) => (
             <div className="card" key={i}>
-              <video
-                src={getVideoUrl(v)}
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="auto"
-              />
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* REVERSE LOOP */}
-      <div className="onam-slider">
-        <div className="onam-track reverse">
-          {DUPLICATED_REVERSE.map((v, i) => (
-            <div className="cardReverse" key={i}>
               <video
                 src={getVideoUrl(v)}
                 autoPlay

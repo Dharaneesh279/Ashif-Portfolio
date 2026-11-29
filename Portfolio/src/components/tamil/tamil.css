@@ -16,13 +16,13 @@
 .tamil{
     width: 100%;
     padding: 20px 0;
-    background: url('/img/Tamil-Video-BG-New.jpg');
+    background: url('/img/Tamil-Video-BG-New.png') no-repeat center center;
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
 }
 .tamil-txt1{
-    color:#fff;
+    color:#C2C2C2;
     font-family: 'Monument-Extended', sans-serif;
     font-size: 3rem;
     text-align: left;
@@ -32,7 +32,7 @@
     animation-timeline: view(50% auto);
 }
 .tamil-txt2{
-    color:#fff;
+    color:#C2C2C2;
     font-family: 'TamilFont', sans-serif;
     font-size: 4rem;
     font-weight: 1000;
@@ -44,10 +44,11 @@
 }
 .Tamilvideo-container {
     display: flex;
-    justify-content: space-between; 
-    gap: 10px;                   
+    justify-content: space-between;
+    gap: 10px;
     padding: 40px;
 }
+
 .Tamilvideo-card {
     display: flex;
     flex-direction: column;
@@ -60,8 +61,29 @@
     animation-timeline: view();
     animation-range: entry 0% cover 40%;
 }
+.Tamilvideo-card .lazy-video-wrapper {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #000;
+}
+.Tamilvideo-card .lazy-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0;
+}
+.Tamilvideo-container:last-of-type {
+    justify-content: center;
+    gap: min(50px, 5vw);
+}
 .tamilDes{
-    color: #fff;
+    color: #C2C2C2;
     font-family: 'Monument-Extended', sans-serif;
     font-size: 1.3rem;
     margin-top: 20px;
@@ -137,6 +159,9 @@
         font-size: 0.7rem;
     }
     .Tamilvideo-card {
+        border-radius: 5px;
+    }
+    .Tamilvideo-card .lazy-video-wrapper {
         border-radius: 5px;
     }
 }

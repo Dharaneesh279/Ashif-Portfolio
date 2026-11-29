@@ -19,9 +19,12 @@
 .onam {
   width: 100%;
   overflow: hidden;
-  padding: 20px 0;
+  padding: 40px 0;
   /* margin-top: 100px; */
-  background: url('/img/Onam-series-New.jpg') no-repeat;
+  background: url('/img/Onam-series-New1.png') no-repeat ;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
 }
 
 .onam-slider {
@@ -104,9 +107,9 @@
 }
 
 @media (max-width: 550px) {
-    /* .onam {
-        margin-top: 70px;
-    } */
+    .onam {
+        background-size:180%;
+    }
     .onamTxt {
         font-size: 2.3rem;
         line-height: 40px;

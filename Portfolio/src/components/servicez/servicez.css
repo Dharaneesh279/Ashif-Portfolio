@@ -14,9 +14,8 @@
     }
 }
 
-
 .servicez{
-    margin-top: 100px;
+    margin-top: 20px;
     background-color: white;
     height: 650px;
 }
@@ -98,6 +97,9 @@
     }
 }
 @media (max-width: 550px) {
+    .onam{
+        background-size:cover;
+    }
     @keyframes blurText {
     0%{
         filter: blur(10px);
@@ -155,8 +157,9 @@
         filter: blur(0px);
     }
     }
+    /* space */
     .servicez{
-        margin-top: 55px;
+        margin-top: 0px;
     }
     .services{
         margin-top:30px;
@@ -172,7 +175,7 @@
 }
 @media (max-width: 400px) {
     .services{
-        margin-top:30px;
+        margin-top: 30px;
         line-height: 3.5;
     }
     .servicesTxt1{
