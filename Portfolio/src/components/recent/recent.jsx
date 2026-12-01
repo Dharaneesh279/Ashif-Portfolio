@@ -11,7 +11,7 @@ const RecentWorks = () => {
       {/* HERO VIDEO (normal video, not lazy) */}
       <video
     className="hero-video"
-    src="/video/2026-Wrapped-Video.mp4"
+    src={getVideoUrl("/video/2026-Wrapped-Video.mp4")}
     poster="/img/2026-Wrapped-TN.png"
     loop
     autoPlay

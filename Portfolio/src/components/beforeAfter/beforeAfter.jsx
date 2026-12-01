@@ -1,5 +1,6 @@
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import LazyVideo from "../LazyVideo/LazyVideo";
+import { getVideoUrl } from "../../utils/video";
 import "../recent/recent.css"; 
 import "./beforeAfter.css";
 
@@ -278,7 +279,7 @@ export default function BeforeAfterVideoSlider({
             {/* AFTER (graded, MASTER) – full frame underneath, visible on the right */}
             <video
               ref={afterRef}
-              src={afterSrc}
+              src={getVideoUrl(afterSrc)}
               poster={poster}
               className="ba-video"
               muted
@@ -295,7 +296,7 @@ export default function BeforeAfterVideoSlider({
             {/* BEFORE (raw, follower) – on top, clipped to the left of the divider */}
             <video
               ref={beforeRef}
-              src={beforeSrc}
+              src={getVideoUrl(beforeSrc)}
               poster={poster}
               className="ba-video"
               style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}

@@ -1,6 +1,7 @@
-const CLOUDINARY_BASE =
+const CLOUDINARY_BASE = (
   import.meta.env.VITE_CLOUDINARY_BASE_URL ||
-  "https://res.cloudinary.com/yzt49wms/video/upload";
+  "https://res.cloudinary.com/rpffffbo/video/upload"
+).replace(/\/+$/, "");
 
 export const getVideoUrl = (path) => {
   if (!path) return "";

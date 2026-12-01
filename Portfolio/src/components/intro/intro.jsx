@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./intro.css";
+import { getVideoUrl } from "../../utils/video";
 
 if (
   typeof window !== "undefined" &&
@@ -125,7 +126,7 @@ export default function Intro({
       <video
         ref={videoRef}
         className="intro__video"
-        src={videoSrc}
+        src={getVideoUrl(videoSrc)}
         muted
         autoPlay
         playsInline
